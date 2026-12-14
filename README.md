@@ -1,4 +1,4 @@
-<img src="Banner.png" width="100%" alt="Bhargava A Profile Banner" />
+<img src="Banner.png" width="100%" alt="Harshvardhan Ramasamy Profile Banner" />
 <div align="center">
 
 # HARSHAA
