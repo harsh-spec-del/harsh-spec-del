@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+<rect x="2" y="2" width="996" height="256" rx="14" fill="#FFFFFF" stroke="#0B7A5B" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="40" rx="14" fill="#0B7A5B" fill-opacity=".25"/>
+<circle cx="28" cy="22" r="6" fill="#FF5F56"/><circle cx="50" cy="22" r="6" fill="#FFBD2E"/><circle cx="72" cy="22" r="6" fill="#27C93F"/>
+<text x="500" y="27" text-anchor="middle" font-size="14" fill="#4B5563">harshvardhan@eaedhen-tech: ~</text>
+<text x="32" y="84" font-size="22" font-weight="400" fill="#0B7A5B" opacity="0">$ whoami<animate attributeName="opacity" from="0" to="1" begin="0s" dur="0.4s" fill="freeze"/></text>
+<text x="32" y="120" font-size="30" font-weight="700" fill="#0B1220" opacity="0">Harshvardhan Ramasamy<animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.4s" fill="freeze"/></text>
+<text x="32" y="166" font-size="22" font-weight="400" fill="#157A6E" opacity="0">Founder & Lead Executive @ Eaedhen Tech<animate attributeName="opacity" from="0" to="1" begin="3.0s" dur="0.4s" fill="freeze"/></text>
+<text x="32" y="202" font-size="22" font-weight="400" fill="#4B5563" opacity="0">B.E. CSE @ RMKEC '29  |  Chennai, India<animate attributeName="opacity" from="0" to="1" begin="4.4s" dur="0.4s" fill="freeze"/></text>
+<text x="32" y="238" font-size="22" font-weight="400" fill="#4B5563" opacity="0">DSA  |  ML  |  Building in public<animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.4s" fill="freeze"/></text>
+<rect x="32" y="252" width="12" height="22" fill="#0B7A5B"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
