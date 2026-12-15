@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="64" viewBox="0 0 480 64">
+<rect x="2" y="8" width="476" height="48" rx="10" fill="#06090E" stroke="#00FF9C" stroke-opacity=".5"/>
+<text x="240" y="40" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="20" font-weight="700" fill="#00FF9C" letter-spacing="1">[ // 01. STACK_TRACE ]
+<animate attributeName="fill" values="#00FF9C;#00F3FF;#00FF9C" dur="5s" repeatCount="indefinite"/></text>
+</svg>

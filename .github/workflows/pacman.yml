@@ -1,0 +1,50 @@
+name: Pac-Man Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pacman
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Pac-Man Contribution Graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
+          hide_month_labels: "false"
+
+      - name: Collect generated SVGs
+        run: |
+          mkdir -p assets/pacman
+          find . -type f -name 'pacman-contribution-graph*.svg' \
+            -not -path './assets/*' -not -path './.git/*' -exec cp {} assets/pacman/ \;
+          ls -la assets/pacman
+
+      - name: Commit and Push to main
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/pacman/
+          git diff --staged --quiet || (
+            git commit -m "chore: update pacman graph [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          )
