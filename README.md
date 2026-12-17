@@ -8,14 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/profile.png" width="190" alt="Harshvardhan Ramasamy" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=1" />
     <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=1" />
-    <img width="100%" alt="Harshvardhan Ramasamy — Founder & Lead Executive Terminal" src="./dark.svg?v=1" />
+    <img width="180" alt="Harshvardhan Ramasamy — Founder & Lead Executive Terminal" src="./dark.svg?v=1" />
   </picture>
 </p>
 
