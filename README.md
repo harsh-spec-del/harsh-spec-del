@@ -39,8 +39,6 @@
 <td width="58%" valign="top">
 
 ```yaml
-$ whoami
-
 name      : Harshvardhan Ramasamy
 role      : Founder & Lead Executive, Eaedhen Tech
 education : Computer Science Engineering
