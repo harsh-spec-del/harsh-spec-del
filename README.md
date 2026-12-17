@@ -1,18 +1,17 @@
 <!-- ====================================================================== -->
-<!-- HARSHVARDHAN RAMASAMY — GitHub Profile README                          -->
-<!-- Founder & Lead Executive @ Eaedhen Tech  -->
-<!-- ====================================================================== -->
+<!-- BHARGAVA A — GitHub Profile README                                    -->
+<!-- Identity: Centaur Engineer | B.Tech CSBS @ RMKEC '28                  -->
 
 <p align="center">
-  <img src="Banner.png" width="100%" alt="Harshvardhan Ramasamy Profile Banner" />
+  <img src="Banner.png" width="100%" alt="Bhargava A Profile Banner" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=1" />
-    <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=1" />
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=2.2" />
+    <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=2.2" />
+    <img width="100%" alt="Harshvardhan Ramasamy — Founder & Lead Executive Terminal" src="./dark.svg?v=2.2" />
   </picture>
-  <img src="./assets/profile.png" width="180" alt="Harshvardhan Ramasamy" />
 </p>
 
 <!-- ====================================================================== -->
@@ -20,7 +19,7 @@
 <!-- ====================================================================== -->
 
 <div align="center">
-  <a href="https://eaedhen-tech.web.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Eaedhen Tech" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/harshvardhan-ramasamy-893827374" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/harsh-spec-del" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/harshx_pov_/" target="_blank"><img src="./assets/buttons/leetcode.svg" height="88" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:harshstuffs@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>
+  <a href="https://eaedhen-tech.web.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Eaedhen Tech" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/harshvardhan-ramasamy-893827374" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/harsh-spec-del" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/harshx_pov_/" target="_blank"><img src="./assets/buttons/leetcode.svg" height="88" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:harshstuffs@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
 </div>
 
 <p align="center">
