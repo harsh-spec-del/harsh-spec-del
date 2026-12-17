@@ -1,5 +1,5 @@
 <!-- ====================================================================== -->
-<!-- BHARGAVA A — GitHub Profile README                                    -->
+<!-- BHARGAVA A - GitHub Profile README                                    -->
 <!-- Identity: Centaur Engineer | B.Tech CSBS @ RMKEC '28                  -->
 
 <p align="center">
@@ -46,9 +46,9 @@ team      : 6-8 people, 5 live products
 
 <h3>⚡ Active Focus</h3>
 
-* 🚀 **Eaedhen Tech** — Leading product, design, dev and sales across 5 live products
-* 📐 **DSA** — Daily problem-solving toward a Google SWE goal
-* 🤖 **Machine Learning** — Theory-first, research-oriented learning
+* 🚀 **Eaedhen Tech** - Leading product, design, dev and sales across 5 live products
+* 📐 **DSA** - Daily problem-solving toward a Google SWE goal
+* 🤖 **Machine Learning** - Theory-first, research-oriented learning
 
 </td>
 
