@@ -43,7 +43,7 @@ $ whoami
 
 name      : Harshvardhan Ramasamy
 role      : Founder & Lead Executive, Eaedhen Tech
-education : B.E. Computer Science Engineering, R.M.K. Engineering College
+education : Computer Science Engineering
 location  : Chennai, India
 team      : 6-8 people, 5 live products
 ```
