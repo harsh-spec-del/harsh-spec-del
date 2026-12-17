@@ -13,6 +13,7 @@
     <source media="(prefers-color-scheme: light)" srcset="./light.svg?v=1" />
     <img width="180" alt="Harshvardhan Ramasamy — Founder & Lead Executive Terminal" src="./dark.svg?v=1" />
   </picture>
+  <img src="./assets/profile.png" width="180" alt="Harshvardhan Ramasamy" />
 </p>
 
 <!-- ====================================================================== -->
