@@ -6,7 +6,7 @@
 <text x="32" y="84" font-size="22" font-weight="400" fill="#00FF9C" opacity="0">$ whoami<animate attributeName="opacity" from="0" to="1" begin="0s" dur="0.4s" fill="freeze"/></text>
 <text x="32" y="120" font-size="30" font-weight="700" fill="#E6EDF3" opacity="0">Harshvardhan Ramasamy<animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.4s" fill="freeze"/></text>
 <text x="32" y="166" font-size="22" font-weight="400" fill="#00F3FF" opacity="0">Founder &amp; Lead Executive @ Eaedhen Tech<animate attributeName="opacity" from="0" to="1" begin="3.0s" dur="0.4s" fill="freeze"/></text>
-<text x="32" y="202" font-size="22" font-weight="400" fill="#8B98A9" opacity="0">B.E. CSE @ RMKEC '29  |  Chennai, India<animate attributeName="opacity" from="0" to="1" begin="4.4s" dur="0.4s" fill="freeze"/></text>
+<text x="32" y="202" font-size="22" font-weight="400" fill="#8B98A9" opacity="0">Chennai, India<animate attributeName="opacity" from="0" to="1" begin="4.4s" dur="0.4s" fill="freeze"/></text>
 <text x="32" y="238" font-size="22" font-weight="400" fill="#8B98A9" opacity="0">DSA  |  ML  |  Building in public<animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.4s" fill="freeze"/></text>
 <rect x="32" y="252" width="12" height="22" fill="#00FF9C"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>

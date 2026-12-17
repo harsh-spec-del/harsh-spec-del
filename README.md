@@ -1,6 +1,6 @@
 <!-- ====================================================================== -->
 <!-- HARSHVARDHAN RAMASAMY — GitHub Profile README                          -->
-<!-- Founder & Lead Executive @ Eaedhen Tech | B.E. CSE @ RMKEC '29         -->
+<!-- Founder & Lead Executive @ Eaedhen Tech  -->
 <!-- ====================================================================== -->
 
 <p align="center">
