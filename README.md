@@ -105,7 +105,7 @@ team      : 6-8 people, 5 live products
 </td>
 </tr>
 <tr>
-<th align="center" width="50%">🗄️ DATA & MACHINE LEARNING</th>
+<th align="center" width="50%">�-�️ DATA & MACHINE LEARNING</th>
 <th align="center" width="50%">🛠️ TOOLS & WORKFLOW</th>
 </tr>
 <tr>
