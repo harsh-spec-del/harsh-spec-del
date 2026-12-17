@@ -19,7 +19,12 @@
 <!-- ====================================================================== -->
 
 <div align="center">
-  <a href="https://eaedhen-tech.web.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Eaedhen Tech" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/harshvardhan-ramasamy-893827374" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/harsh-spec-del" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/harshx_pov_/" target="_blank"><img src="./assets/buttons/leetcode.svg" height="88" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:harshstuffs@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
+  <a href="https://eaedhen-tech.web.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Eaedhen Tech" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/harshvardhan-ramasamy-893827374" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/harsh-spec-del" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/harshx_pov_/" target="_blank"><img src="./assets/buttons/leetcode.svg" height="88" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:harshstuffs@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
 </div>
 
 <p align="center">
@@ -76,36 +81,7 @@ team      : 6-8 people, 5 live products
 
 <table align="center" width="100%">
 <tr>
-<th align="center" width="50%">💻 LANGUAGES & CORE</th>
-<th align="center" width="50%">🌐 WEB & BACKEND</th>
-</tr>
-<tr>
-<td align="center" valign="top">
-<br/>
-<img src="https://img.icons8.com/color/96/c-plus-plus-logo.png" width="44" height="44" alt="C++" title="C++" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/python--v1.png" width="44" height="44" alt="Python" title="Python" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/c-programming.png" width="44" height="44" alt="C" title="C" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/java-coffee-cup-logo--v1.png" width="44" height="44" alt="Java" title="Java" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/javascript--v1.png" width="44" height="44" alt="JavaScript" title="JavaScript" />
-<br/><br/>
-<code>C++</code> • <code>Python</code> • <code>C</code> • <code>Java</code> • <code>JavaScript</code>
-<br/><br/>
-</td>
-<td align="center" valign="top">
-<br/>
-<img src="https://img.icons8.com/color/96/react-native.png" width="44" height="44" alt="React" title="React" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/fluency/96/vite.png" width="44" height="44" alt="Vite.js" title="Vite.js" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/nodejs.png" width="44" height="44" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/django.png" width="44" height="44" alt="Django" title="Django" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/html-5--v1.png" width="44" height="44" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/css3.png" width="44" height="44" alt="CSS3" title="CSS3" />
-<br/><br/>
-<code>React</code> • <code>Vite</code> • <code>Node.js</code> • <code>Django</code> • <code>FastAPI</code> • <code>HTML/CSS</code>
-<br/><br/>
-</td>
-</tr>
-<tr>
-<th align="center" width="50%">�-�️ DATA & MACHINE LEARNING</th>
+<th align="center" width="50%">📊 DATA & MACHINE LEARNING</th>
 <th align="center" width="50%">🛠️ TOOLS & WORKFLOW</th>
 </tr>
 <tr>
@@ -115,7 +91,7 @@ team      : 6-8 people, 5 live products
 <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/96/external-mongodb-a-cross-platform-document-oriented-database-program-logo-color-tal-revivo.png" width="44" height="44" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
 <img src="https://img.icons8.com/color/96/numpy.png" width="44" height="44" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
 <img src="https://img.icons8.com/color/96/pandas.png" width="44" height="44" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicators/devicons/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn" />
 <br/><br/>
 <code>PostgreSQL</code> • <code>MongoDB</code> • <code>NumPy</code> • <code>Pandas</code> • <code>scikit-learn</code>
 <br/><br/>
@@ -171,6 +147,7 @@ team      : 6-8 people, 5 live products
 
 <table align="center" width="100%">
 <tr>
+
 <td width="100%">
 
 ### 💼 Experience & Leadership
@@ -234,7 +211,6 @@ team      : 6-8 people, 5 live products
 > Built and sold to independent quiz masters across Chennai and Pondicherry, generating ₹10,000+ in revenue.
 
 </td>
-
 </tr>
 
 <tr>
@@ -258,7 +234,6 @@ team      : 6-8 people, 5 live products
 > Natural-language-to-SPARQL query module on a fine-tuned TinyLlama.
 
 </td>
-
 </tr>
 
 <tr>
@@ -272,7 +247,6 @@ team      : 6-8 people, 5 live products
 > Internal dashboard for department-level performance tracking, currently running as a pilot.
 
 </td>
-
 </tr>
 </table>
 
@@ -288,17 +262,22 @@ team      : 6-8 people, 5 live products
 
 <table align="center" width="100%">
 <tr>
+
 <td align="center" width="50%">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harsh-spec-del&theme=tokyonight" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harsh-spec-del&theme=github" alt="GitHub summary statistics" />
-  </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harsh-spec-del&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harsh-spec-del&theme=github" alt="GitHub summary statistics" />
+</picture>
+
 </td>
 <td align="center" width="50%">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harsh-spec-del&theme=tokyonight" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harsh-spec-del&theme=github" alt="Most committed languages" />
-  </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harsh-spec-del&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harsh-spec-del&theme=github" alt="Most committed languages" />
+</picture>
+
 </td>
 </tr>
 </table>
@@ -382,27 +361,34 @@ team      : 6-8 people, 5 live products
 <table align="center" width="100%">
 <thead>
 <tr>
+
 <th align="left" width="50%">🏆 Hackathons & Competitions</th>
 <th align="left" width="50%">📜 Certifications & Patent</th>
 </tr>
 </thead>
 <tbody>
+
 <tr>
+
 <td valign="top">
-  <ul>
-    <li>🏁 <strong>Finalist</strong> — <em>Agentica 2.0 (IIIT Sri City)</em></li>
-    <li>🥇 <strong>1st Prize</strong> — <em>Eco Club Hackathon</em></li>
-    <li>🚀 <strong>Top 10 of 360+ teams</strong> — <em>RMK Innovate</em></li>
-    <li>🏆 <strong>Best Innovative Product Award</strong> — <em>Internal</em></li>
-  </ul>
+
+<ul>
+  <li>🏁 <strong>Finalist</strong> — <em>Agentica 2.0 (IIIT Sri City)</em></li>
+  <li>🥇 <strong>1st Prize</strong> — <em>Eco Club Hackathon</em></li>
+  <li>🚀 <strong>Top 10 of 360+ teams</strong> — <em>RMK Innovate</em></li>
+  <li>🏆 <strong>Best Innovative Product Award</strong> — <em>Internal</em></li>
+</ul>
+
 </td>
 <td valign="top">
-  <ul>
-    <li>📄 <strong>Co-inventor</strong> — <em>Indian patent application 202641108063 A (wearable safety ring)</em></li>
-    <li>☁️ <strong>NPTEL</strong> — <em>Cloud Computing (88%)</em></li>
-    <li>🐍 <strong>NPTEL</strong> — <em>Joy of Computing using Python</em></li>
-    <li>📐 <strong>NPTEL</strong> — <em>Essential Mathematics for Machine Learning</em></li>
-  </ul>
+
+<ul>
+  <li>📄 <strong>Co-inventor</strong> — <em>Indian patent application 202641108063 A (wearable safety ring)</em></li>
+  <li>☁️ <strong>NPTEL</strong> — <em>Cloud Computing (88%)</em></li>
+  <li>🐍 <strong>NPTEL</strong> — <em>Joy of Computing using Python</em></li>
+  <li>📐 <strong>NPTEL</strong> — <em>Essential Mathematics for Machine Learning</em></li>
+</ul>
+
 </td>
 </tr>
 </tbody>
@@ -419,14 +405,18 @@ team      : 6-8 people, 5 live products
 </p>
 
 <table align="center" width="100%">
+
 <thead>
 <tr>
+
 <th align="left" width="32%">📡 TELEMETRY / STATUS</th>
 <th align="left" width="68%">⚡ SPECIFICATION & DISPATCH PARAMETERS</th>
 </tr>
 </thead>
 <tbody>
+
 <tr>
+
 <td><b>🟢 Status & Availability</b></td>
 <td>
   <code>ONLINE</code> &nbsp; <code>OPEN TO INTERNSHIPS</code> &nbsp; <code>SWE + PRODUCT</code>
@@ -435,6 +425,7 @@ team      : 6-8 people, 5 live products
 </td>
 </tr>
 <tr>
+
 <td><b>⚡ Response SLA</b></td>
 <td>
   <code>&lt; 24 HOURS</code> &nbsp; <code>DIRECT PRIORITY</code>
@@ -443,12 +434,14 @@ team      : 6-8 people, 5 live products
 </td>
 </tr>
 <tr>
+
 <td><b>🛠️ Key Vectors</b></td>
 <td>
   <code>C++</code> · <code>Python</code> · <code>React</code> · <code>Django</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>DSA</code> · <code>Machine Learning</code>
 </td>
 </tr>
 <tr>
+
 <td><b>📍 Node Coordinates</b></td>
 <td>
   <code>Chennai, India</code> &nbsp;•&nbsp; <em>Open to Relocation & Remote Engagements</em>
@@ -460,7 +453,10 @@ team      : 6-8 people, 5 live products
 <br/>
 
 <div align="center">
-  <a href="mailto:harshstuffs@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/harshvardhan-ramasamy-893827374" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://eaedhen-tech.web.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Eaedhen Tech" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/harsh-spec-del" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>
+  <a href="mailto:harshstuffs@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/harshvardhan-ramasamy-893827374" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://eaedhen-tech.web.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Eaedhen Tech" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/harsh-spec-del" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>
 </div>
 
 <br/>
