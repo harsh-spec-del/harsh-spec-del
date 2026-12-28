@@ -52,7 +52,7 @@ team      : 6-8 people, 5 live products
 <h3>⚡ Active Focus</h3>
 
 * 🚀 **Eaedhen Tech** - Leading product, design, dev and sales across 5 live products
-* 📐 **DSA** - Daily problem-solving toward a Google SWE goal
+* 📐 **DSA** - Daily problem-solving 
 * 🤖 **Machine Learning** - Theory-first, research-oriented learning
 
 </td>
